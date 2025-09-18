@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tincan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://projecttincan.com/tincan.xsd">
+  <activities>
+    <activity id="http://IequsstD9pPJXPE6RWEwnxL1q6vxxKKJ_rise" type="http://adlnet.gov/expapi/activities/course">
+      <name lang="en-US">Co-creating in Digital Spaces</name>
+      <description lang="en-US">Digital tools have changed the way professionals collaborate, communicate, and co-create content. This tutorial explores the expectations and practicalities of co-creating in digital spaces. It introduces generic skills that you can apply across different digital platforms to contribute positively to online communication; it also provides tips and advice on how to create digital content in collaborative online spaces.&lt;strong&gt;By the end of this 15-minute tutorial you will be able to:&amp;nbsp;&lt;/strong&gt;&lt;ol&gt;&lt;li&gt;Apply online communication methods for effective digital team work.&lt;/li&gt;&lt;li&gt;Recognise your digital presence in the workplace as consumer, contributor, and repository of information.&amp;nbsp;&lt;/li&gt;&lt;li&gt;Identify a range of digital tools to facilitate professional work.&lt;/li&gt;&lt;/ol&gt;</description>
+      <launch lang="en-US">index.html</launch>
+    </activity>
+      <activity id="http://IequsstD9pPJXPE6RWEwnxL1q6vxxKKJ_rise/udRG4ont8naTCitGB8Tez-HUQbincE_q" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Welcome /blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://IequsstD9pPJXPE6RWEwnxL1q6vxxKKJ_rise/dkNQ-sL4AaJLbYaRhIBkxC24YpPzcmUB" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Best Practices for Efficient Co-Creation/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://IequsstD9pPJXPE6RWEwnxL1q6vxxKKJ_rise/23V3u_YDvSFS-CgEmkHJdasQtjefcrTm" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Steps for Problem Solving/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://IequsstD9pPJXPE6RWEwnxL1q6vxxKKJ_rise/rTOMIJJBpvO6OAQeNS2_PoV3leadOZVv" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Tools and Software/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://IequsstD9pPJXPE6RWEwnxL1q6vxxKKJ_rise/6S_iPq5WG5459pEyQPWi64bQD9rlhQxR" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Creating Digital Content/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://IequsstD9pPJXPE6RWEwnxL1q6vxxKKJ_rise/7rBNjp2sXozfKWrjtS1TUcsq-buG75y7" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Co-creating in Digital Spaces Quiz /quiz</name>
+      <description lang="en-US">Congratulations, you have completed the tutorial on Co-creating in Digital Spaces. There will now be a short quiz to review what you learned. You must achieve a score of 100% to pass the quiz. You can retake the quiz as many times as you need.</description>
+    </activity>
+                                  
+<activity id="http://IequsstD9pPJXPE6RWEwnxL1q6vxxKKJ_rise/7rBNjp2sXozfKWrjtS1TUcsq-buG75y7/clozkgdl00002356xn0i6ngn4" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">True or False: Notes that you resolve in digital documents can never be retrieved again</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_clozkgdl20004356x6x8vt4ph</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_clozkgdl20003356xs55hcrc5</id>
+    <description lang="en-US">True</description>
+  </component>
+    <component>
+    <id>choice_clozkgdl20004356x6x8vt4ph</id>
+    <description lang="en-US">False</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://IequsstD9pPJXPE6RWEwnxL1q6vxxKKJ_rise/7rBNjp2sXozfKWrjtS1TUcsq-buG75y7/clskolyt4016e2a6rrnattfx2" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">What does the presence of a creative commons licence tell you?&amp;nbsp;</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_clskolyt4016f2a6ria7spjgb</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_clskolyt4016f2a6ria7spjgb</id>
+    <description lang="en-US">How you are allowed to use the work </description>
+  </component>
+    <component>
+    <id>choice_clskolyt4016g2a6rozzpfhdz</id>
+    <description lang="en-US">That this work was AI generated</description>
+  </component>
+    <component>
+    <id>choice_clskonveh016h2a6rxpkoqtvd</id>
+    <description lang="en-US">That this is a copy of the original work</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://IequsstD9pPJXPE6RWEwnxL1q6vxxKKJ_rise/7rBNjp2sXozfKWrjtS1TUcsq-buG75y7/clskoxqda016i2a6rbb05nejb" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">What are some ways you can more efficiently manage the varying schedules of your coworkers? Check all that apply.</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_clskoxqdb016j2a6r9b2g09ww</correctResponsePattern>
+    <correctResponsePattern>choice_clskoxqdb016k2a6rt9nbb5g5</correctResponsePattern>
+    <correctResponsePattern>choice_clskoxqdb016l2a6rf6jzvguj</correctResponsePattern>
+    <correctResponsePattern>choice_clskoxqdb016m2a6rbc0kv7sa</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_clskoxqdb016j2a6r9b2g09ww</id>
+    <description lang="en-US">Sharing your work calendar&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_clskoxqdb016l2a6rf6jzvguj</id>
+    <description lang="en-US">Allowing participants to edit online meeting invitations or suggest new times for a meeting&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_clskoxqdb016m2a6rbc0kv7sa</id>
+    <description lang="en-US">Use polls to find times that work for everyone.</description>
+  </component>
+    <component>
+    <id>choice_clskoxqdb016k2a6rt9nbb5g5</id>
+    <description lang="en-US">Try to keep recurring meetings consistent by scheduling them at the same time every week&amp;nbsp;</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://IequsstD9pPJXPE6RWEwnxL1q6vxxKKJ_rise/7rBNjp2sXozfKWrjtS1TUcsq-buG75y7/clskp30uk01ac2a6r94ie4j4y" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">A manager shared with you some confidential company information related to your work. Without confirming with your manager, can you tell your work friend about what you learned?&amp;nbsp;</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_clskp30uk01ae2a6r4iza3ogj</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_clskp30uk01ad2a6r8b28g97s</id>
+    <description lang="en-US">Yes! You both work for the same company so it&amp;rsquo;s fine&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_clskp30uk01ae2a6r4iza3ogj</id>
+    <description lang="en-US">No. Sometimes sharing information, even with people in your company, will breach legal agreements related to that information.&amp;nbsp;</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://IequsstD9pPJXPE6RWEwnxL1q6vxxKKJ_rise/7rBNjp2sXozfKWrjtS1TUcsq-buG75y7/clskp7l6g01af2a6rcv2u9qfq" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">You are working for a company that creates software for businesses. You have been tasked with promoting a new product &amp;nbsp;- a tool that allows professionals to add an additional five minute slot before and after scheduled meetings in their calendar for comfort breaks.To market this tool, what should you do?</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_clskpadxw01ai2a6rokeq2ahn</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_clskp7l6h01ag2a6rp4ewj59y</id>
+    <description lang="en-US">Only contact existing clients and use established networks to market your tool specifically to professionals.</description>
+  </component>
+    <component>
+    <id>choice_clskp7l6h01ah2a6rgyv5xtv5</id>
+    <description lang="en-US">Use only social media to market to a broad range of people who follow your company.&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_clskpadxw01ai2a6rokeq2ahn</id>
+    <description lang="en-US">Do both and try to maximise the product&amp;rsquo;s reach.</description>
+  </component>
+    </choices>
+  </activity>
+                      <activity id="http://IequsstD9pPJXPE6RWEwnxL1q6vxxKKJ_rise/HQzPzqWcAUTU7ZKlA93On2sxplBgINPq" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">End of Tutorial /blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://IequsstD9pPJXPE6RWEwnxL1q6vxxKKJ_rise/p2WsvNJ89kHLnxvsNXpB8alhrjkPJXZW" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Acknowledgements/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+        </activities>
+</tincan>
